@@ -2,51 +2,6 @@ import Link from "next/link";
 import PublicHeader from "@/app/components/public-header";
 import PublicFooter from "@/app/components/public-footer";
 
-const focusAreas = [
-  {
-    number: "01",
-    title: "Community Development",
-    description:
-      "Explore initiatives designed to support communities, strengthen local participation, and create meaningful opportunities.",
-    tag: "COMMUNITY",
-  },
-  {
-    number: "02",
-    title: "Market Women",
-    description:
-      "A dedicated space for future initiatives, resources, and information supporting market women and their communities.",
-    tag: "EMPOWERMENT",
-  },
-  {
-    number: "03",
-    title: "Programs & Projects",
-    description:
-      "Discover approved programs, project activities, implementation updates, and opportunities for collaboration.",
-    tag: "DEVELOPMENT",
-  },
-];
-
-const principles = [
-  {
-    number: "01",
-    title: "Accountability",
-    description:
-      "Clear responsibilities, reliable information, and transparent organizational processes.",
-  },
-  {
-    number: "02",
-    title: "Collaboration",
-    description:
-      "Building constructive relationships with communities, institutions, and partners.",
-  },
-  {
-    number: "03",
-    title: "Impact",
-    description:
-      "Working toward practical outcomes that respond to community needs and development priorities.",
-  },
-];
-
 function ArrowIcon() {
   return (
     <svg
@@ -62,6 +17,19 @@ function ArrowIcon() {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
+    </svg>
+  );
+}
+
+function PlayIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className="h-8 w-8"
+    >
+      <path d="M8 5v14l11-7z" />
     </svg>
   );
 }
@@ -88,41 +56,43 @@ export default function Home() {
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 sm:mb-7 sm:gap-3 sm:px-4 sm:py-2">
               <span className="h-2 w-2 rounded-full bg-amber-400" />
               <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-blue-100 sm:text-xs sm:tracking-[0.16em]">
-                Our organization. Our mission. Our future.
+                LMA Project Management Unit
               </span>
             </div>
 
             <h1 className="max-w-3xl text-3xl font-bold leading-[1.12] tracking-tight sm:text-4xl md:text-5xl lg:text-7xl">
-              Advancing development.
+              Giving a voice to the voiceless.
               <span className="mt-1 block text-amber-400 sm:mt-2">
-                Strengthening communities.
+                Building better markets.
               </span>
             </h1>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-blue-100 sm:mt-7 sm:text-base sm:leading-8 md:text-lg">
-              Welcome to the LMA digital platform. Explore organizational
-              information, leadership profiles, projects, programs, staff
-              verification, and connect with our team.
+              The Liberia Marketing Association Project Management Unit is
+              committed to strengthening market development, improving
+              sanitation, supporting market communities and advancing
+              initiatives that create safer, cleaner and more organized
+              markets across Liberia.
             </p>
 
             <div className="mt-6 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:gap-4">
               <Link
-                href="/about"
-                className="inline-flex items-center justify-center gap-3 rounded-lg bg-amber-400 px-5 py-3 text-sm font-bold text-blue-950 transition hover:bg-amber-300 sm:px-6 sm:py-4"
+                href="/contact"
+                className="inline-flex items-center justify-center gap-3 rounded-lg bg-emerald-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-emerald-700 sm:px-6 sm:py-4"
               >
-                Discover LMA
+                Partner With Us
                 <ArrowIcon />
               </Link>
               <Link
                 href="/projects"
                 className="inline-flex items-center justify-center rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10 sm:px-6 sm:py-4"
               >
-                Explore Our Work
+                Explore Our Projects
               </Link>
             </div>
 
             <p className="mt-5 text-xs leading-6 text-blue-200 sm:mt-8">
-              An organizational website for the Liberia Marketing Association.
+              Official website of the Liberia Marketing Association — Project Management Unit
             </p>
           </div>
 
@@ -133,10 +103,10 @@ export default function Home() {
               <div className="flex items-start justify-between gap-3 sm:gap-4">
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-amber-400 sm:text-xs sm:tracking-[0.2em]">
-                    The LMA platform
+                    Our Mission
                   </p>
                   <h2 className="mt-2 text-xl font-bold sm:mt-3 sm:text-2xl lg:text-3xl">
-                    One connected organization.
+                    Transforming markets. Empowering communities.
                   </h2>
                 </div>
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400/10 text-amber-400 sm:h-12 sm:w-12">
@@ -158,16 +128,16 @@ export default function Home() {
               </div>
 
               <p className="mt-4 text-sm leading-6 text-blue-100 sm:mt-5 sm:leading-7">
-                A digital home for LMA&apos;s institutional identity,
-                project information, team, and organizational resources.
+                Working with market communities, development partners and
+                government institutions to create lasting change.
               </p>
 
               <div className="mt-6 space-y-0 sm:mt-8">
                 {[
-                  ["01", "Leadership & team profiles"],
-                  ["02", "Projects and community programs"],
-                  ["03", "Staff identity verification"],
-                  ["04", "Organizational information"],
+                  ["01", "Market development & modernization"],
+                  ["02", "Sanitation & security improvements"],
+                  ["03", "Community engagement & leadership"],
+                  ["04", "Partnership & institutional support"],
                 ].map(([number, label]) => (
                   <div
                     key={number}
@@ -190,87 +160,444 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Organizational principles */}
-      <section className="border-y border-slate-200 bg-slate-50 px-5 py-10 sm:px-8 sm:py-16">
+      {/* Voice of the Voiceless Documentary */}
+      <section className="bg-gradient-to-b from-slate-50 to-white px-5 py-12 sm:px-8 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-8 max-w-3xl sm:mb-12">
+          <div className="mx-auto max-w-3xl text-center">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-700">
-              Our Principles
+              Featured Documentary
             </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-blue-950 sm:mt-4 sm:text-3xl md:text-4xl">
-              Guiding values for our work
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-blue-950 sm:text-4xl md:text-5xl">
+              The Voice of the Voiceless
             </h2>
+            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              A documentary showcasing the challenges and aspirations of
+              Liberia&apos;s market communities, and the work of the LMA-PMU in
+              giving voice to those often unheard in development conversations.
+            </p>
           </div>
 
-          <div className="grid gap-6 sm:gap-8 md:grid-cols-3">
-            {principles.map((principle) => (
-              <article
-                key={principle.number}
-                className="border-l-2 border-amber-400 pl-4 sm:pl-6"
-              >
-                <p className="text-xs font-bold tracking-widest text-amber-700 sm:text-sm">
-                  {principle.number}
-                </p>
-                <h3 className="mt-2 text-lg font-bold text-blue-950 sm:mt-3 sm:text-xl">
-                  {principle.title}
+          {/* Video Player Placeholder */}
+          <div className="mx-auto mt-10 max-w-5xl">
+            <div className="relative aspect-video overflow-hidden rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-blue-950 to-blue-900 shadow-2xl">
+              <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
+                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white/10 backdrop-blur-sm transition hover:bg-white/20 sm:h-24 sm:w-24">
+                  <PlayIcon />
+                </div>
+                <h3 className="mt-6 text-xl font-bold text-white sm:text-2xl">
+                  Documentary Coming Soon
                 </h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600 sm:mt-3 sm:leading-7">
-                  {principle.description}
+                <p className="mt-3 max-w-md text-sm leading-6 text-blue-100 sm:text-base">
+                  The official "Voice of the Voiceless" documentary will be
+                  published here once production is complete.
                 </p>
-              </article>
+                <p className="mt-4 rounded-full bg-amber-400/20 px-4 py-2 text-xs font-semibold text-amber-200">
+                  Official release date to be announced
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About LMA-PMU */}
+      <section className="border-y border-slate-200 bg-white px-5 py-12 sm:px-8 sm:py-20 lg:py-28">
+        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:gap-16">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-700">
+              About LMA-PMU
+            </p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-blue-950 sm:text-4xl md:text-5xl">
+              Driving change. Transforming markets.
+            </h2>
+            <p className="mt-6 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              The Liberia Marketing Association Project Management Unit works
+              at the intersection of market development, community
+              empowerment, and institutional capacity building.
+            </p>
+            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              Through strategic partnerships, targeted interventions, and
+              community-led initiatives, we support market modernization,
+              improve sanitation standards, enhance security, and strengthen
+              the voices of market communities across Liberia.
+            </p>
+            <Link
+              href="/about"
+              className="mt-6 inline-flex items-center gap-2 font-semibold text-blue-900 hover:text-amber-700"
+            >
+              Learn more about LMA-PMU
+              <ArrowIcon />
+            </Link>
+          </div>
+
+          <div className="grid gap-4 sm:gap-6">
+            {[
+              {
+                title: "Leadership",
+                description:
+                  "Strong institutional leadership guiding market development strategy and community engagement.",
+              },
+              {
+                title: "Market Development",
+                description:
+                  "Modernizing market infrastructure, operations, and governance for sustainable growth.",
+              },
+              {
+                title: "Sanitation & Security",
+                description:
+                  "Improving market environments through targeted sanitation and security initiatives.",
+              },
+              {
+                title: "Community Engagement",
+                description:
+                  "Working directly with market women and communities to identify needs and co-create solutions.",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="rounded-xl border border-slate-200 bg-slate-50 p-5 sm:p-6"
+              >
+                <h3 className="font-bold text-blue-950">{item.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  {item.description}
+                </p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Focus areas */}
-      <section className="scroll-mt-8 px-5 py-12 sm:px-8 sm:py-20 lg:py-28">
+      {/* Featured Project: Operation Keep It Clean */}
+      <section className="bg-slate-50 px-5 py-12 sm:px-8 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end sm:gap-6">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-700">
-                What we do
-              </p>
-              <h2 className="mt-3 text-2xl font-bold tracking-tight text-blue-950 sm:mt-4 sm:text-3xl md:text-4xl lg:text-5xl">
-                Our areas of focus
-              </h2>
-            </div>
-            <p className="max-w-lg text-sm leading-6 text-slate-600 sm:leading-7">
-              A framework for presenting LMA&apos;s projects,
-              activities, and community initiatives.
+          <div className="mb-10 max-w-3xl sm:mb-14">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-700">
+              Featured Initiative
+            </p>
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-blue-950 sm:text-4xl md:text-5xl">
+              Operation Keep It Clean
+            </h2>
+            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              A pilot sanitation and security initiative at Rally Time Market,
+              demonstrating the impact of targeted market improvements.
             </p>
           </div>
 
-          <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {focusAreas.map((area) => (
-              <article
-                key={area.number}
-                className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:p-7 lg:p-9"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-blue-950/20 sm:text-3xl">
-                    {area.number}
-                  </span>
-                  <span className="rounded-full bg-amber-50 px-2.5 py-1 text-[10px] font-bold tracking-[0.15em] text-amber-800 sm:px-3 sm:py-1.5">
-                    {area.tag}
-                  </span>
+          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg">
+            <div className="grid lg:grid-cols-[1fr_1.2fr]">
+              {/* Project Image Placeholder */}
+              <div className="relative aspect-[4/3] bg-gradient-to-br from-blue-950 to-blue-900 lg:aspect-auto">
+                <div className="flex h-full items-center justify-center p-8 text-center">
+                  <div>
+                    <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-white/10 backdrop-blur-sm sm:h-20 sm:w-20">
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        className="h-8 w-8 text-white sm:h-10 sm:w-10"
+                        strokeWidth="1.5"
+                        stroke="currentColor"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"
+                        />
+                      </svg>
+                    </div>
+                    <p className="mt-4 text-sm font-semibold text-white">
+                      Project documentation in progress
+                    </p>
+                    <p className="mt-2 text-xs text-blue-200">
+                      Official project photography to be added
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Project Details */}
+              <div className="p-6 sm:p-8 lg:p-10">
+                <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1.5 text-xs font-semibold text-emerald-800">
+                  <span className="h-2 w-2 rounded-full bg-emerald-600"></span>
+                  Pilot Project — Rally Time Market
                 </div>
 
-                <h3 className="mt-6 text-xl font-bold text-blue-950 sm:mt-9 sm:text-2xl">
-                  {area.title}
+                <h3 className="text-2xl font-bold text-blue-950 sm:text-3xl">
+                  Rally Time Market Pilot
                 </h3>
-                <p className="mt-3 flex-1 text-sm leading-6 text-slate-600 sm:mt-4 sm:leading-7">
-                  {area.description}
+
+                <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+                  Operation Keep It Clean represents a comprehensive approach
+                  to market improvement, addressing sanitation, security, and
+                  community engagement at Rally Time Market.
                 </p>
+
+                <div className="mt-6 space-y-4">
+                  <div className="flex gap-3">
+                    <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
+                      <svg
+                        className="h-3.5 w-3.5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth={3}
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-slate-900">
+                        Security Improvements
+                      </h4>
+                      <p className="mt-1 text-sm text-slate-600">
+                        Enhanced security measures and community safety
+                        protocols.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex gap-3">
+                    <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
+                      <svg
+                        className="h-3.5 w-3.5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth={3}
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-slate-900">
+                        Sanitation Standards
+                      </h4>
+                      <p className="mt-1 text-sm text-slate-600">
+                        Implementation of improved sanitation infrastructure
+                        and practices.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex gap-3">
+                    <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
+                      <svg
+                        className="h-3.5 w-3.5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth={3}
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-slate-900">
+                        Community Participation
+                      </h4>
+                      <p className="mt-1 text-sm text-slate-600">
+                        Active engagement with market communities in project
+                        planning and implementation.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-8">
+                  <Link
+                    href="/projects"
+                    className="inline-flex items-center gap-2 rounded-lg bg-blue-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-800"
+                  >
+                    View All Projects
+                    <ArrowIcon />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Partners & Sponsors */}
+      <section className="border-y border-slate-200 bg-white px-5 py-12 sm:px-8 sm:py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-700">
+              Partners & Sponsors
+            </p>
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-blue-950 sm:text-4xl md:text-5xl">
+              Working together for impact
+            </h2>
+            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              LMA-PMU collaborates with development partners, corporate
+              sponsors, and community organizations to advance market
+              development initiatives across Liberia.
+            </p>
+          </div>
+
+          {/* Current Partners */}
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:mt-16">
+            {/* Libango */}
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 text-center transition hover:shadow-lg sm:p-10">
+              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-2xl border-2 border-blue-950 bg-white sm:h-32 sm:w-32">
+                <div className="text-center">
+                  <p className="text-2xl font-black text-blue-950 sm:text-3xl">
+                    LIBANGO
+                  </p>
+                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-widest text-slate-500">
+                    Partner
+                  </p>
+                </div>
+              </div>
+              <h3 className="mt-6 text-xl font-bold text-blue-950">
+                Libango
+              </h3>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                Supporting LMA-PMU initiatives and market development programs.
+              </p>
+            </div>
+
+            {/* eWallie */}
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 text-center transition hover:shadow-lg sm:p-10">
+              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-2xl border-2 border-blue-950 bg-white sm:h-32 sm:w-32">
+                <div className="text-center">
+                  <p className="text-2xl font-black text-blue-950 sm:text-3xl">
+                    eWALLIE
+                  </p>
+                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-widest text-slate-500">
+                    Partner
+                  </p>
+                </div>
+              </div>
+              <h3 className="mt-6 text-xl font-bold text-blue-950">
+                eWallie
+              </h3>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                Supporting LMA-PMU initiatives and market development programs.
+              </p>
+            </div>
+          </div>
+
+          {/* Become a Partner CTA */}
+          <div className="mt-12 text-center">
+            <p className="text-sm font-medium text-slate-600">
+              Interested in supporting LMA-PMU&apos;s work?
+            </p>
+            <Link
+              href="/contact"
+              className="mt-4 inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 font-semibold text-white transition hover:bg-emerald-700"
+            >
+              Become a Partner
+              <ArrowIcon />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Impact Story */}
+      <section className="bg-gradient-to-br from-blue-950 to-blue-900 px-5 py-12 text-white sm:px-8 sm:py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-400">
+                Partnership Impact
+              </p>
+              <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
+                Real support. Real impact.
+              </h2>
+              <p className="mt-6 text-sm leading-7 text-blue-100 sm:text-base sm:leading-8">
+                Every contribution to LMA-PMU&apos;s work creates tangible
+                change in market communities across Liberia.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm sm:p-8">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-amber-400/20 px-3 py-1.5 text-xs font-semibold text-amber-200">
+                Partnership Contribution
+              </div>
+
+              <h3 className="text-2xl font-bold text-white sm:text-3xl">
+                US$2,000 Contribution
+              </h3>
+
+              <p className="mt-4 text-sm leading-7 text-blue-100 sm:text-base sm:leading-8">
+                A significant partnership contribution of US$2,000 has been
+                secured to support LMA-PMU&apos;s ongoing market development
+                initiatives and community programs.
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-3">
+                {[
+                  "Market Infrastructure",
+                  "Community Programs",
+                  "Capacity Building",
+                ].map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full border border-white/20 bg-white/5 px-3 py-1.5 text-xs font-medium text-white"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <div className="mt-8 border-t border-white/10 pt-6">
+                <p className="text-sm text-blue-200">
+                  Funds allocated to support targeted market improvements and
+                  institutional capacity development.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="bg-slate-50 px-5 py-12 sm:px-8 sm:py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-600 to-emerald-700 shadow-2xl">
+            <div className="grid gap-8 p-8 sm:p-12 lg:grid-cols-[1.2fr_1fr] lg:items-center lg:gap-12">
+              <div>
+                <h2 className="text-3xl font-bold text-white sm:text-4xl md:text-5xl">
+                  Partner with LMA-PMU
+                </h2>
+                <p className="mt-4 text-sm leading-7 text-emerald-50 sm:text-base sm:leading-8">
+                  Join us in transforming markets, empowering communities, and
+                  building sustainable development across Liberia. We welcome
+                  corporate partnerships, development partnerships, financial
+                  sponsorship, in-kind contributions, and community support.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
                 <Link
                   href="/contact"
-                  className="mt-5 inline-flex items-center gap-3 border-t border-slate-100 pt-4 text-sm font-semibold text-blue-900 group-hover:text-amber-700 sm:mt-8 sm:gap-3 sm:pt-5"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-4 font-bold text-emerald-700 transition hover:bg-emerald-50"
                 >
-                  Learn more
+                  Get in Touch
                   <ArrowIcon />
                 </Link>
-              </article>
-            ))}
+                <Link
+                  href="/about"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/30 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                >
+                  Learn More
+                  <ArrowIcon />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -295,11 +622,9 @@ export default function Home() {
                 />
               </svg>
             </div>
-            <h3 className="mt-5 text-xl font-bold sm:text-2xl">
-              Leadership
-            </h3>
+            <h3 className="mt-5 text-xl font-bold sm:text-2xl">Leadership</h3>
             <p className="mt-3 text-sm leading-6 text-blue-100 sm:leading-7">
-              Meet the people guiding LMA&apos;s mission and coordinating
+              Meet the people guiding LMA-PMU&apos;s mission and coordinating
               organizational priorities.
             </p>
             <Link
@@ -328,11 +653,9 @@ export default function Home() {
                 />
               </svg>
             </div>
-            <h3 className="mt-5 text-xl font-bold sm:text-2xl">
-              Projects
-            </h3>
+            <h3 className="mt-5 text-xl font-bold sm:text-2xl">Projects</h3>
             <p className="mt-3 text-sm leading-6 text-blue-100 sm:leading-7">
-              Explore LMA&apos;s project portfolio and community development
+              Explore LMA-PMU&apos;s project portfolio and market development
               initiatives.
             </p>
             <Link
