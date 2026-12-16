@@ -17,10 +17,10 @@ export default function Logo({ variant = "default", size = "md", className = "" 
   return (
     <div className={`relative ${sizeClasses[size]} ${className}`}>
       <Image
-        src="/images/lma-pmu-logo.svg"
+        src="/images/lma-pmu-logo.jpeg"
         alt="Liberia Marketing Association - Project Management Unit"
         width={200}
-        height={80}
+        height={200}
         className="h-full w-auto object-contain"
         priority
       />
