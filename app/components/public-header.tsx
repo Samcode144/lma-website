@@ -2,14 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-
-function BrandMark() {
-  return (
-    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-950 text-sm font-black tracking-wider text-amber-400 ring-1 ring-amber-400/40">
-      LMA
-    </div>
-  );
-}
+import Logo from "@/app/components/Logo";
 
 function ArrowIcon() {
   return (
@@ -106,38 +99,30 @@ export default function PublicHeader() {
   return (
     <>
       {/* Development notice */}
-      <div className="bg-blue-950 px-4 py-2.5 text-center text-xs font-medium tracking-wide text-blue-100 sm:text-sm">
-        <span className="mr-2 inline-block h-2 w-2 rounded-full bg-amber-400" />
-        LMA DIGITAL PLATFORM
-        <span className="mx-2 text-blue-400">|</span>
-        WEBSITE PROTOTYPE — UNDER DEVELOPMENT
+      <div className="bg-[#064515] px-4 py-2.5 text-center text-xs font-medium tracking-wide text-white sm:text-sm">
+        <span className="mr-2 inline-block h-2 w-2 rounded-full bg-[#F5C328]" />
+        LMA-PMU DIGITAL PLATFORM
+        <span className="mx-2 text-[#F5C328]">|</span>
+        OFFICIAL WEBSITE
       </div>
 
       {/* Header and navigation */}
-      <header className="relative z-50 border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
+      <header className="relative z-50 border-b border-slate-200 bg-white shadow-sm">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
           <Link
             href="/"
-            aria-label="LMA homepage"
-            className="flex items-center gap-3"
+            aria-label="LMA-PMU homepage"
+            className="flex items-center transition hover:opacity-80"
           >
-            <BrandMark />
-            <div>
-              <p className="text-xl font-extrabold tracking-tight text-blue-950">
-                LMA
-              </p>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500 sm:text-xs">
-                Project Management Unit
-              </p>
-            </div>
+            <Logo size="md" />
           </Link>
 
           {/* Desktop CTA */}
           <Link
             href="/contact"
-            className="hidden items-center gap-2 rounded-lg bg-blue-950 px-4 py-3 text-sm font-semibold text-white transition hover:bg-blue-800 lg:inline-flex"
+            className="hidden items-center gap-2 rounded-lg bg-[#064515] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#064515]/90 lg:inline-flex"
           >
-            Contact LMA
+            Contact LMA-PMU
             <ArrowIcon />
           </Link>
 
@@ -145,7 +130,7 @@ export default function PublicHeader() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="inline-flex items-center justify-center rounded-lg p-2.5 text-blue-950 transition hover:bg-slate-100 lg:hidden"
+            className="inline-flex items-center justify-center rounded-lg p-2.5 text-[#064515] transition hover:bg-slate-100 lg:hidden"
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-menu"
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
@@ -156,20 +141,20 @@ export default function PublicHeader() {
           {/* Desktop navigation */}
           <nav
             aria-label="Main navigation"
-            className="hidden items-center gap-x-6 text-sm font-medium text-slate-600 lg:flex"
+            className="hidden items-center gap-x-6 text-sm font-medium text-[#064515] lg:flex"
           >
             {navigation.map((item) => (
               <Link
                 key={item.label}
                 href={item.href}
-                className="transition hover:text-blue-800"
+                className="transition hover:text-[#F5C328]"
               >
                 {item.label}
               </Link>
             ))}
             <Link
               href="/verification"
-              className="font-semibold text-amber-700 transition hover:text-amber-900"
+              className="font-semibold text-[#F5C328] transition hover:text-[#064515]"
             >
               Staff Verification
             </Link>
@@ -180,7 +165,7 @@ export default function PublicHeader() {
         {mobileMenuOpen && (
           <div
             id="mobile-menu"
-            className="fixed inset-0 top-[6.5rem] z-40 bg-white lg:hidden"
+            className="fixed inset-0 top-[6rem] z-40 bg-white lg:hidden"
           >
             <nav
               aria-label="Mobile navigation"
@@ -192,7 +177,7 @@ export default function PublicHeader() {
                     key={item.label}
                     href={item.href}
                     onClick={closeMobileMenu}
-                    className="rounded-lg px-4 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-blue-800"
+                    className="rounded-lg px-4 py-3 text-base font-medium text-[#064515] transition hover:bg-slate-50 hover:text-[#F5C328]"
                   >
                     {item.label}
                   </Link>
@@ -200,7 +185,7 @@ export default function PublicHeader() {
                 <Link
                   href="/verification"
                   onClick={closeMobileMenu}
-                  className="rounded-lg px-4 py-3 text-base font-semibold text-amber-700 transition hover:bg-amber-50 hover:text-amber-900"
+                  className="rounded-lg px-4 py-3 text-base font-semibold text-[#F5C328] transition hover:bg-[#F5C328]/10 hover:text-[#064515]"
                 >
                   Staff Verification
                 </Link>
@@ -210,9 +195,9 @@ export default function PublicHeader() {
                 <Link
                   href="/contact"
                   onClick={closeMobileMenu}
-                  className="flex w-full items-center justify-center gap-2 rounded-lg bg-blue-950 px-6 py-4 text-base font-semibold text-white transition hover:bg-blue-800"
+                  className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#064515] px-6 py-4 text-base font-semibold text-white transition hover:bg-[#064515]/90"
                 >
-                  Contact LMA
+                  Contact LMA-PMU
                   <ArrowIcon />
                 </Link>
               </div>

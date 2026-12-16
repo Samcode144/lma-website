@@ -3,6 +3,12 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  
+  /* Official LMA-PMU Brand Colors */
+  --lma-green: #064515;
+  --lma-gold: #F5C328;
+  --lma-navy: #10265A;
+  --lma-white: #FFFFFF;
 }
 
 @theme inline {
@@ -10,6 +16,12 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  /* LMA-PMU Brand Colors */
+  --color-lma-green: var(--lma-green);
+  --color-lma-gold: var(--lma-gold);
+  --color-lma-navy: var(--lma-navy);
+  --color-lma-white: var(--lma-white);
 }
 
 @media (prefers-color-scheme: dark) {
