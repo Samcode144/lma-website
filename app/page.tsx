@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PublicHeader from "@/app/components/public-header";
 import PublicFooter from "@/app/components/public-footer";
+import YouTubeEmbed from "@/app/components/youtube-embed";
 
 function ArrowIcon() {
   return (
@@ -177,25 +178,13 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Video Player Placeholder */}
+          {/* Video Player */}
           <div className="mx-auto mt-10 max-w-5xl">
-            <div className="relative aspect-video overflow-hidden rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-[#064515] to-[#064515]/80 shadow-2xl">
-              <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
-                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white/10 backdrop-blur-sm transition hover:bg-white/20 sm:h-24 sm:w-24">
-                  <PlayIcon />
-                </div>
-                <h3 className="mt-6 text-xl font-bold text-white sm:text-2xl">
-                  Documentary Coming Soon
-                </h3>
-                <p className="mt-3 max-w-md text-sm leading-6 text-white/90 sm:text-base">
-                  The official "Voice of the Voiceless" documentary will be
-                  published here once production is complete.
-                </p>
-                <p className="mt-4 rounded-full bg-[#F5C328]/20 px-4 py-2 text-xs font-semibold text-[#F5C328]">
-                  Official release date to be announced
-                </p>
-              </div>
-            </div>
+            <YouTubeEmbed
+              videoId="yTAnuGwPJDQ"
+              title="The Voice of the Voiceless - LMA-PMU Documentary"
+              className="border-2 border-slate-200 shadow-2xl"
+            />
           </div>
         </div>
       </section>
