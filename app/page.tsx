@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import PublicHeader from "@/app/components/public-header";
 import PublicFooter from "@/app/components/public-footer";
 
@@ -449,20 +450,19 @@ export default function Home() {
 
           {/* Current Partners */}
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:mt-16">
-            {/* Libango */}
+            {/* Libango Energy */}
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 text-center transition hover:shadow-lg sm:p-10">
-              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-2xl border-2 border-[#064515] bg-white sm:h-32 sm:w-32">
-                <div className="text-center">
-                  <p className="text-2xl font-black text-[#064515] sm:text-3xl">
-                    LIBANGO
-                  </p>
-                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-widest text-slate-500">
-                    Partner
-                  </p>
-                </div>
+              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-2xl bg-white p-4 sm:h-32 sm:w-32">
+                <Image
+                  src="/images/partners/libango-energy.jpg"
+                  alt="Libango Energy official partner logo"
+                  width={128}
+                  height={128}
+                  className="h-full w-full object-contain"
+                />
               </div>
               <h3 className="mt-6 text-xl font-bold text-[#064515]">
-                Libango
+                Libango Energy
               </h3>
               <p className="mt-3 text-sm leading-6 text-slate-600">
                 Supporting LMA-PMU initiatives and market development programs.
@@ -471,15 +471,14 @@ export default function Home() {
 
             {/* eWallie */}
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-8 text-center transition hover:shadow-lg sm:p-10">
-              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-2xl border-2 border-[#064515] bg-white sm:h-32 sm:w-32">
-                <div className="text-center">
-                  <p className="text-2xl font-black text-[#064515] sm:text-3xl">
-                    eWALLIE
-                  </p>
-                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-widest text-slate-500">
-                    Partner
-                  </p>
-                </div>
+              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-2xl bg-white p-4 sm:h-32 sm:w-32">
+                <Image
+                  src="/images/partners/ewallie.jpeg"
+                  alt="eWallie official partner logo"
+                  width={128}
+                  height={128}
+                  className="h-full w-full object-contain"
+                />
               </div>
               <h3 className="mt-6 text-xl font-bold text-[#064515]">
                 eWallie
