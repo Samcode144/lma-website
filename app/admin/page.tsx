@@ -34,14 +34,14 @@ async function AdminDashboard() {
 
   return (
     <main className="min-h-screen bg-slate-100">
-      <header className="border-b border-slate-200 bg-slate-950 px-4 py-4 text-white sm:px-6 sm:py-5">
+      <header className="border-b border-slate-200 bg-[#064515] px-4 py-4 text-white sm:px-6 sm:py-5">
         <div className="mx-auto flex max-w-6xl items-center gap-3 sm:gap-4">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-sm font-bold text-slate-950 sm:h-12 sm:w-12">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F5C328] text-sm font-bold text-[#064515] sm:h-12 sm:w-12">
             LMA
           </div>
 
           <div>
-            <p className="text-xs font-medium text-amber-400 sm:text-sm">
+            <p className="text-xs font-medium text-[#F5C328] sm:text-sm">
               Liberia Marketing Association
             </p>
             <h1 className="text-base font-bold sm:text-xl">
@@ -53,11 +53,11 @@ async function AdminDashboard() {
 
       <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="text-xs font-semibold uppercase tracking-wider text-amber-700 sm:text-sm">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#F5C328] sm:text-sm">
             Secure Administration
           </p>
 
-          <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:mt-3 sm:text-3xl">
+          <h2 className="mt-2 text-2xl font-bold text-[#064515] sm:mt-3 sm:text-3xl">
             Welcome to the LMA Dashboard
           </h2>
 
@@ -68,7 +68,7 @@ async function AdminDashboard() {
 
           {/* Staff Management Section */}
           <div className="mt-6 sm:mt-8">
-            <h3 className="text-base font-bold text-slate-900 sm:text-lg">
+            <h3 className="text-base font-bold text-[#064515] sm:text-lg">
               Staff Management
             </h3>
             <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -78,9 +78,9 @@ async function AdminDashboard() {
             <div className="mt-3 grid gap-3 sm:mt-4 sm:gap-4 md:grid-cols-2 lg:grid-cols-3">
               <Link
                 href="/employees"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-amber-400 hover:bg-amber-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#F5C328] hover:bg-[#F5C328]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Employee Management
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -90,9 +90,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/employees/id-cards"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-amber-400 hover:bg-amber-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#F5C328] hover:bg-[#F5C328]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Staff ID Cards
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -102,9 +102,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/verification"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-amber-400 hover:bg-amber-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#F5C328] hover:bg-[#F5C328]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Public Verification
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -116,7 +116,7 @@ async function AdminDashboard() {
 
           {/* Website Content Management Section */}
           <div className="mt-8 sm:mt-10">
-            <h3 className="text-base font-bold text-slate-900 sm:text-lg">
+            <h3 className="text-base font-bold text-[#064515] sm:text-lg">
               Website Content Management
             </h3>
             <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -126,9 +126,9 @@ async function AdminDashboard() {
             <div className="mt-3 grid gap-3 sm:mt-4 sm:gap-4 md:grid-cols-2 lg:grid-cols-3">
               <Link
                 href="/admin/cms/leadership"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#064515] hover:bg-[#064515]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Leadership Profiles
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -138,9 +138,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/admin/cms/departments"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#064515] hover:bg-[#064515]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Departments
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -150,9 +150,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/admin/cms/projects"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#064515] hover:bg-[#064515]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Projects
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -162,9 +162,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/admin/cms/programs"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#064515] hover:bg-[#064515]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Programs
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -174,9 +174,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/admin/cms/partnerships"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#064515] hover:bg-[#064515]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   Partnerships
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -186,9 +186,9 @@ async function AdminDashboard() {
 
               <Link
                 href="/admin/cms/news"
-                className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 sm:p-5"
+                className="rounded-xl border border-slate-200 p-4 transition hover:border-[#064515] hover:bg-[#064515]/10 sm:p-5"
               >
-                <h4 className="text-sm font-semibold text-slate-900 sm:text-base">
+                <h4 className="text-sm font-semibold text-[#064515] sm:text-base">
                   News & Announcements
                 </h4>
                 <p className="mt-1.5 text-xs text-slate-600 sm:mt-2 sm:text-sm">
@@ -208,7 +208,7 @@ async function AdminDashboard() {
 
           <Link
             href="/"
-            className="mt-4 inline-block text-sm font-medium text-amber-700 hover:text-amber-800 sm:mt-5"
+            className="mt-4 inline-block text-sm font-medium text-[#064515] hover:text-[#F5C328] sm:mt-5"
           >
             Return to homepage
           </Link>

@@ -56,18 +56,18 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-12">
+    <main className="flex min-h-screen items-center justify-center bg-[#064515] px-4 py-12">
       <section className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-2xl">
         <div className="mb-8 text-center">
-          <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-900 text-2xl font-bold text-amber-400">
+          <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#064515] text-2xl font-bold text-[#F5C328]">
             LMA
           </div>
 
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#F5C328]">
             LMA Administration
           </p>
 
-          <h1 className="mt-3 text-3xl font-bold text-slate-900">
+          <h1 className="mt-3 text-3xl font-bold text-[#064515]">
             Welcome back
           </h1>
 
@@ -92,7 +92,7 @@ export default function LoginPage() {
               required
               value={email}
               onChange={(event) => setEmail(event.target.value)}
-              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-100"
+              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none focus:border-[#F5C328] focus:ring-2 focus:ring-[#F5C328]/20"
               placeholder="Enter your administrator email"
             />
           </div>
@@ -112,7 +112,7 @@ export default function LoginPage() {
               required
               value={password}
               onChange={(event) => setPassword(event.target.value)}
-              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-100"
+              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none focus:border-[#F5C328] focus:ring-2 focus:ring-[#F5C328]/20"
               placeholder="Enter your password"
             />
           </div>
@@ -129,7 +129,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-lg bg-slate-900 px-4 py-3 font-semibold text-white transition hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-60"
+            className="w-full rounded-lg bg-[#064515] px-4 py-3 font-semibold text-white transition hover:bg-[#064515]/90 disabled:cursor-not-allowed disabled:opacity-60"
           >
             {loading ? "Signing in..." : "Sign in securely"}
           </button>
@@ -142,7 +142,7 @@ export default function LoginPage() {
         <div className="mt-6 border-t border-slate-200 pt-4 text-center">
           <Link
             href="/"
-            className="text-sm font-medium text-amber-700 hover:text-amber-800"
+            className="text-sm font-medium text-[#064515] hover:text-[#F5C328]"
           >
             Return to LMA homepage
           </Link>

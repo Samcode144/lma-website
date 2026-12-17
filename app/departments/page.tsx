@@ -5,11 +5,13 @@ import { getPublishedDepartments } from "@/lib/cms/queries";
 import { getContentImageUrl } from "@/lib/cms/images";
 import PublicHeader from "@/app/components/public-header";
 import PublicFooter from "@/app/components/public-footer";
+import DatabaseError from "@/app/components/database-error";
 
 async function DepartmentsContent() {
-  await connection();
-  const supabase = await createClient();
-  const departments = await getPublishedDepartments(supabase);
+  try {
+    await connection();
+    const supabase = await createClient();
+    const departments = await getPublishedDepartments(supabase);
 
   return (
     <main className="min-h-screen bg-white">
@@ -86,6 +88,38 @@ async function DepartmentsContent() {
       <PublicFooter />
     </main>
   );
+  } catch (error) {
+    console.error("Error loading departments content:", error);
+    
+    return (
+      <main className="min-h-screen bg-white">
+        <PublicHeader />
+
+        <section className="bg-blue-950 px-5 py-12 text-white sm:px-8 sm:py-16 lg:py-20">
+          <div className="mx-auto max-w-7xl">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-400">
+              Our Structure
+            </p>
+            <h1 className="mt-3 max-w-3xl text-3xl font-bold leading-tight tracking-tight sm:mt-4 sm:text-4xl md:text-5xl lg:text-6xl">
+              Departments and organizational units.
+            </h1>
+            <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-100 sm:mt-6 sm:text-base sm:leading-8 md:text-lg">
+              LMA&apos;s work is organized across departments and teams, each focused
+              on specialized areas of project management and community engagement.
+            </p>
+          </div>
+        </section>
+
+        <section className="px-5 py-12 sm:px-8 sm:py-20 lg:py-28">
+          <div className="mx-auto max-w-7xl">
+            <DatabaseError />
+          </div>
+        </section>
+
+        <PublicFooter />
+      </main>
+    );
+  }
 }
 
 export default function DepartmentsPage() {
